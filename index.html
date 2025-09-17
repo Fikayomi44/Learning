@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Frontend Mentor | Blog preview card</title>
+  </head>
+  <body>
+    <section
+      class="flex min-h-screen items-center flex-col justify-center bg-[#F6D050] p-4"
+    >
+      <div
+        class="block max-w-md flex-col rounded-3xl bg-[white] border-r-9 border-b-9 border-t-1 border-l-1 border-solid justify-center p-[1.5rem] md:flex md:max-w-6xl"
+      >
+        <div class="md:w-full mb-4">
+          <img
+            src="./assets/images/illustration-article.svg"
+            alt=""
+            width="310"
+            class="rounded-[12px] md:w-full"
+          />
+        </div>
+        <div class="flex flex-col">
+          <button
+            class="mt-4 mb-1 rounded-md bg-[#F6D050] px-4 py-1 text-sm font-bold text-black capitalize w-23 hover:bg-[#E3B341] md:mt-0"
+          >
+            learning
+          </button>
+          <small class="text-sm capitalize text-[15px] font-[500] mt-[1rem]"
+            >published 21 dec 2023</small
+          >
+          <h2 class="font-bold text-[22px] pt-3">HTML & CSS Fundamentals</h2>
+          <p class="pt-3 text-[16px] text-[gray]">
+            This languages are the bachbone of every<br />
+            website, Defining colour, context and<br />
+            presentation
+          </p>
+          <div class="mt-4 flex items-center gap-4">
+            <img src="./assets/images/image-avatar.webp" alt="" width="30" />
+            <p class="font-bold">Greg Hooper</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="text-center text-[12px] text-gray-500">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="https://github.com/Fikayomi44">motion</a>.
+    </div>
+  </body>
+</html>
